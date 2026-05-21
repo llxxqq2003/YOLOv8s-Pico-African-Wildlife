@@ -1,0 +1,9 @@
+yolo detect train data=coco8.yaml model=yolo11s.pt epochs=100 imgsz=640
+
+yolo train data=D:\pycharm\YOLOv8sPico\african-wildlife\valid\data.yaml model=ultralytics-main/ultralytics-main/ultralytics/cfg/models/v8/yolov8-picodet.yaml epochs=300 imgsz=320 batch=4  device=cpu
+
+$env:KMP_DUPLICATE_LIB_OK="TRUE" ; yolo train model=ultralytics-main/ultralytics-main/ultralytics/cfg/models/yolov8s_c2fattention1.yaml data=african-wildlife/valid/data.yaml epochs=100 imgsz=320 batch=4 name=yolov8s_c2fattention1_exp
+
+$env:KMP_DUPLICATE_LIB_OK="TRUE" ; yolo train model=ultralytics-main/ultralytics-main/ultralytics/cfg/models/yolov8s_c2fattention2.yaml data=african-wildlife/valid/data.yaml epochs=100 imgsz=320 batch=4 name=yolov8s_c2fattention2_exp
+
+$env:KMP_DUPLICATE_LIB_OK="TRUE" ; yolo train model=D:\pycharm\YOLOv8sPico\ultralytics-main\ultralytics-main\ultralytics\cfg\models\yolov8s_c2fattention1.yaml data=D:\pycharm\YOLOv8sPico\african-wildlife\valid\data.yaml epochs=100 imgsz=320 batch=4 name=yolov8s_c2fattention1_exp
